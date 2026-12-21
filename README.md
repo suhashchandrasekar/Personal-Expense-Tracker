@@ -88,7 +88,7 @@ Run on Linux/macOS:
 4. Clone the repository:
 
 ``` bash
-git clone https://github.com/YOUR-USERNAME/Personal-Expense-Tracker.git
+git clone https://github.com/suhashchandrasekar/Personal-Expense-Tracker.git
 ```
 
 5. Each member works on their assigned module.
